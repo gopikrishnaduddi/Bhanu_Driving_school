@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Placeholder icon until the real logo is supplied: "SB" over a gold lane marking. -->
+  <rect width="64" height="64" rx="12" fill="#080808"/>
+  <text x="32" y="37" text-anchor="middle" font-family="Manrope, Arial, Helvetica, sans-serif" font-weight="800" font-size="25" letter-spacing="1" fill="#D4AF37">SB</text>
+  <path d="M13 48h9M28 48h8M42 48h9" stroke="#D4AF37" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
